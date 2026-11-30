@@ -1,7 +1,7 @@
 {
   "buildCommand": "pnpm run vercel:build",
   "functions": {
-    "src/index.ts": {
+    "src/app.ts": {
       "includeFiles": "prisma/vercel.db"
     }
   }

@@ -1,3 +1,5 @@
+import "./runtime-db.js";
+
 import express from "express";
 import cors from "cors";
 import { feedRouter } from "./routes/feed.routes";

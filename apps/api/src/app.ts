@@ -14,13 +14,11 @@ app.use(
 
 app.use(express.json());
 
-app.use("/feed", feedRouter);
+app.use(["/feed", "/api/feed"], feedRouter);
+app.use(["/swipe", "/api/swipe"], swipeRouter);
+app.use(["/matches", "/api/matches"], matchesRouter);
 
-app.use("/swipe", swipeRouter);
-
-app.use("/matches", matchesRouter);
-
-app.get("/health", (_req, res) => {
+app.get(["/health", "/api/health"], (_req, res) => {
   res.status(200).json({
     status: "ok",
     service: "coy-discover-api",

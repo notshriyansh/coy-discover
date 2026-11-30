@@ -8,7 +8,8 @@
     "build": "tsc",
     "start": "node dist/src/server.js",
     "test": "vitest run",
-    "seed": "tsx prisma/seed.ts"
+    "seed": "tsx prisma/seed.ts",
+    "vercel:build": "prisma generate && prisma db push && tsx prisma/seed.ts && tsc"
   },
   "keywords": [],
   "author": "",

@@ -273,6 +273,12 @@ async function main() {
     prisma.swipe.deleteMany(),
   ]);
 
+  await prisma.user.upsert({
+    where: { id: demoUser.id },
+    update: demoUser,
+    create: demoUser,
+  });
+
   const seededUsers = [];
 
   for (let i = 0; i < profiles.length; i++) {

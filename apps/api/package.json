@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
+    "dev": "tsx watch src/dev-server.ts",
     "build": "tsc",
-    "start": "node dist/src/server.js",
+    "start": "node dist/src/dev-server.js",
     "test": "vitest run",
     "seed": "tsx prisma/seed.ts",
     "vercel:build": "prisma generate && prisma db push && tsx prisma/seed.ts && tsc"
